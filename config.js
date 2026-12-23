@@ -8,7 +8,7 @@ window.SKILLLLLAB = {
   // Numero WhatsApp per essere contattato.
   // Scrivilo con il prefisso 39, senza + e senza spazi. Esempio: "393331234567"
   // Se resta vuoto, i pulsanti aprono i DM di Instagram.
-  whatsapp: "",
+  whatsapp: "393780953811",
 
   // Il messaggio già scritto quando aprono la chat con te.
   messaggio: "INFO",
