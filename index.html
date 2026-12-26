@@ -38,6 +38,7 @@ section{padding:84px 0}
 .btn svg{width:21px;height:21px;flex:none}.btn:active{transform:scale(.97)}
 .b-qui{background:var(--lime);color:#0d1519}.b-qui:hover{background:#d6ff83}
 .b-dm{box-shadow:inset 0 0 0 2px var(--fuchsia)}.b-dm:hover{background:rgba(240,42,216,.16)}
+.b-suite{box-shadow:inset 0 0 0 2px var(--cyan);background:var(--bg)}.b-suite:hover{background:#10303a}.hero .b-suite{flex:1 1 100%}
 .b-wa{box-shadow:inset 0 0 0 2px var(--wa)}.b-wa:hover{background:rgba(37,211,102,.16)}
 .top .btn{min-height:44px;padding:8px 18px;font-size:.95rem}
 [aria-disabled]{opacity:.6;cursor:default}[aria-disabled].b-wa:hover{background:none}.scelte>[aria-disabled]:hover{background:#16232a}
@@ -101,7 +102,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 .dock.on{transform:none;visibility:visible;transition:transform .4s var(--ease)}
 .dock .btn{flex:1;min-height:50px;padding:8px 10px;font-size:.96rem;gap:7px}
 
-@media (min-width:640px){.hero .b-qui{flex:0 1 auto}.hero .b-dm,.hero .b-wa{flex:0 1 auto;min-height:62px}.elle{grid-template-columns:1fr 1fr;gap:34px 30px}}
+@media (min-width:640px){.hero .b-qui{flex:0 1 auto}.hero .b-dm,.hero .b-wa{flex:0 1 auto;min-height:62px}.hero .b-suite{flex:0 1 auto;min-height:62px}.elle{grid-template-columns:1fr 1fr;gap:34px 30px}}
 @media (min-width:960px){
  section{padding:120px 0}.hero{padding:64px 0 100px}.hero .wrap{grid-template-columns:1.15fr .85fr;gap:64px}
  .top nav{display:flex}
@@ -252,7 +253,7 @@ article.tappa{padding:2px 8px 40px 38px;background:linear-gradient(var(--c),var(
   <symbol id="i-check" viewBox="0 0 16 11"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M1 6l3 3 6-7M6 8.5l.6.5 6-7"/></symbol>
   <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></g></symbol>
 </svg>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M4 4h16v12H11l-5 4v-4H4z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-suite" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M4 4h16v12H11l-5 4v-4H4z"/></symbol></svg>
 <header class="top"><i class="corsa" aria-hidden="true"></i><div class="wrap">
   <a href="#inizio" aria-label="SkillllLab, torna all'inizio"><img src="img/logo-originale.png" alt="SkillllLab" width="146" height="44" style="width:146px;height:44px"></a>
   <nav aria-label="Sezioni"><a href="#servizi">Cosa facciamo</a><a href="#assistente">Assistente WhatsApp</a><a href="#lavoro">Come lavoriamo</a></nav>
@@ -267,6 +268,7 @@ article.tappa{padding:2px 8px 40px 38px;background:linear-gradient(var(--c),var(
       <button class="btn b-qui" type="button" data-chat-apri><svg><use href="#i-chat"/></svg>Scrivici qui</button>
       <a class="btn b-dm" data-ig href="https://ig.me/m/skilllllab"><svg><use href="#i-ig"/></svg>Scrivici in DM</a>
       <a class="btn b-wa" data-wa aria-disabled="true"><svg><use href="#i-wa"/></svg><span data-wa-testo>WhatsApp in arrivo</span></a>
+      <a class="btn b-suite" href="https://skilllllab.github.io/lab/"><svg><use href="#i-suite"/></svg>Prova le app di Suite Lab</a>
     </div>
   </div>
   <figure class="qr"><div class="qr-in">
